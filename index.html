@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bali Travel Itinerary — 7 Days in Paradise</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --deep: #0D1B1E;
+    --teal: #1A6B6B;
+    --teal-light: #2A9D8F;
+    --sand: #F5EDD6;
+    --sand-dark: #E8D9B8;
+    --rust: #C1440E;
+    --sage: #5C7A5C;
+    --text: #1C1C1C;
+    --muted: #6B6B6B;
+    --white: #FDFCF8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* HERO */
+  .hero {
+    background: var(--deep);
+    position: relative;
+    overflow: hidden;
+    padding: 80px 40px 60px;
+    text-align: center;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: 
+      radial-gradient(ellipse at 20% 50%, rgba(42,157,143,0.25) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.2) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(193,68,14,0.15) 0%, transparent 40%);
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    border: 1px solid rgba(201,168,76,0.4);
+    padding: 6px 20px;
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 88px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1;
+    position: relative;
+    letter-spacing: -1px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.6);
+    margin-top: 16px;
+    position: relative;
+    letter-spacing: 1px;
+  }
+
+  .hero-pills {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 32px;
+    position: relative;
+  }
+
+  .pill {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.85);
+    padding: 8px 18px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .pill.gold { background: rgba(201,168,76,0.2); border-color: rgba(201,168,76,0.5); color: var(--gold-light); }
+
+  /* NAV */
+  .nav-tabs {
+    background: var(--deep);
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    scrollbar-width: none;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .nav-tabs::-webkit-scrollbar { display: none; }
+
+  .nav-tab {
+    padding: 14px 22px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    cursor: pointer;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .nav-tab:hover { color: rgba(255,255,255,0.85); }
+  .nav-tab.active { color: var(--gold-light); border-bottom-color: var(--gold); }
+
+  /* SECTIONS */
+  .section { display: none; padding: 60px 24px; max-width: 1100px; margin: 0 auto; }
+  .section.active { display: block; }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 8px;
+  }
+
+  .section-title span { color: var(--teal-light); }
+
+  .section-lead {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 48px;
+    max-width: 600px;
+  }
+
+  /* DAY CARDS */
+  .day-card {
+    background: var(--white);
+    border: 1px solid var(--sand-dark);
+    border-radius: 16px;
+    margin-bottom: 36px;
+    overflow: hidden;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+  }
+
+  .day-header {
+    background: var(--deep);
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .day-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1;
+    min-width: 56px;
+  }
+
+  .day-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: var(--white);
+    font-weight: 700;
+  }
+
+  .day-info p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 3px;
+    letter-spacing: 0.5px;
+  }
+
+  .day-toggle {
+    margin-left: auto;
+    color: var(--gold);
+    font-size: 22px;
+    transition: transform 0.3s;
+  }
+
+  .day-card.open .day-toggle { transform: rotate(180deg); }
+
+  .day-body {
+    display: none;
+    padding: 32px 28px;
+  }
+
+  .day-card.open .day-body { display: block; }
+
+  .time-block {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 0 24px;
+    margin-bottom: 24px;
+  }
+
+  .time-label {
+    text-align: right;
+    padding-top: 4px;
+  }
+
+  .time-tag {
+    display: inline-block;
+    background: var(--sand);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--teal);
+  }
+
+  .time-tag.eve { background: rgba(193,68,14,0.1); color: var(--rust); }
+  .time-tag.noon { background: rgba(42,157,143,0.12); color: var(--teal-light); }
+
+  .time-content {
+    border-left: 2px solid var(--sand-dark);
+    padding-left: 20px;
+  }
+
+  .time-content h4 {
+    font-weight: 600;
+    font-size: 16px;
+    color: var(--deep);
+    margin-bottom: 6px;
+  }
+
+  .time-content p { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+
+  .activity-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .chip {
+    background: var(--sand);
+    border-radius: 100px;
+    padding: 4px 12px;
+    font-size: 12px;
+    color: var(--teal);
+    font-weight: 500;
+  }
+
+  .chip.orange { background: rgba(193,68,14,0.08); color: var(--rust); }
+  .chip.green { background: rgba(92,122,92,0.1); color: var(--sage); }
+
+  /* RESTAURANT TABLE */
+  .rest-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-bottom: 32px; }
+
+  .rest-table thead tr {
+    background: var(--deep);
+    color: var(--gold-light);
+  }
+
+  .rest-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .rest-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--sand-dark);
+    vertical-align: top;
+  }
+
+  .rest-table tbody tr:hover { background: var(--sand); }
+
+  .rest-name { font-weight: 600; color: var(--deep); font-size: 14px; }
+  .rest-type { font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .stars { color: var(--gold); font-size: 12px; }
+
+  .price-tag {
+    display: inline-block;
+    background: rgba(42,157,143,0.1);
+    color: var(--teal);
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  /* HOTEL CARDS */
+  .hotel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px; }
+
+  .hotel-card {
+    border: 1px solid var(--sand-dark);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+
+  .hotel-card:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+
+  .hotel-top {
+    background: var(--teal);
+    padding: 18px 20px 14px;
+    position: relative;
+  }
+
+  .hotel-area {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 4px;
+  }
+
+  .hotel-name { font-family: 'Playfair Display', serif; font-size: 18px; color: white; font-weight: 700; }
+
+  .hotel-tier {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--gold);
+    color: var(--deep);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 100px;
+    letter-spacing: 0.5px;
+  }
+
+  .hotel-body { padding: 18px 20px; }
+  .hotel-price { font-size: 20px; font-weight: 700; color: var(--teal); margin-bottom: 6px; }
+  .hotel-price span { font-size: 12px; font-weight: 400; color: var(--muted); }
+  .hotel-desc { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+  .hotel-best { font-size: 12px; color: var(--sage); font-weight: 600; }
+
+  .hotel-link {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--deep);
+    color: var(--gold-light);
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: background 0.2s;
+  }
+
+  .hotel-link:hover { background: var(--teal); color: white; }
+
+  /* BUDGET TABLE */
+  .budget-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 20px; }
+  .budget-table th { background: var(--deep); color: var(--gold-light); padding: 12px 16px; text-align: left; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+  .budget-table td { padding: 13px 16px; border-bottom: 1px solid var(--sand-dark); }
+  .budget-table tr:hover td { background: var(--sand); }
+  .budget-table .total-row td { background: var(--teal); color: white; font-weight: 700; font-size: 15px; }
+  .budget-table .total-row td:last-child { font-size: 18px; }
+
+  .budget-tier {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .budget-tier.b { background: rgba(92,122,92,0.15); color: var(--sage); }
+  .budget-tier.m { background: rgba(42,157,143,0.12); color: var(--teal); }
+  .budget-tier.l { background: rgba(201,168,76,0.15); color: #8B6914; }
+
+  /* TIPS */
+  .tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin-bottom: 40px; }
+
+  .tip-card {
+    background: var(--white);
+    border: 1px solid var(--sand-dark);
+    border-radius: 14px;
+    padding: 24px;
+    border-top: 3px solid var(--teal-light);
+  }
+
+  .tip-icon { font-size: 28px; margin-bottom: 12px; }
+  .tip-title { font-weight: 700; font-size: 16px; color: var(--deep); margin-bottom: 8px; }
+  .tip-content { font-size: 13.5px; color: var(--muted); line-height: 1.7; }
+  .tip-content strong { color: var(--text); }
+
+  /* TRANSPORT */
+  .transport-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-bottom: 36px; }
+
+  .transport-card {
+    background: var(--sand);
+    border-radius: 14px;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid var(--sand-dark);
+  }
+
+  .transport-icon { font-size: 36px; margin-bottom: 10px; }
+  .transport-name { font-weight: 700; font-size: 15px; color: var(--deep); margin-bottom: 4px; }
+  .transport-cost { font-size: 18px; font-weight: 700; color: var(--teal); margin-bottom: 6px; }
+  .transport-desc { font-size: 12px; color: var(--muted); }
+
+  /* HIDDEN GEMS */
+  .gems-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+
+  .gem-card {
+    background: linear-gradient(135deg, var(--deep) 0%, #1A3A3A 100%);
+    border-radius: 14px;
+    padding: 24px;
+    color: white;
+  }
+
+  .gem-emoji { font-size: 32px; margin-bottom: 10px; }
+  .gem-name { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; color: var(--gold-light); margin-bottom: 6px; }
+  .gem-desc { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.6; }
+  .gem-tip { font-size: 12px; color: var(--gold); margin-top: 10px; font-weight: 600; }
+
+  /* WEATHER ALERT */
+  .alert-box {
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.4);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 32px;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  .alert-box strong { color: #8B6914; }
+
+  /* VISA SECTION */
+  .visa-steps { counter-reset: step; }
+  .visa-step {
+    counter-increment: step;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  .visa-step::before {
+    content: counter(step);
+    min-width: 32px;
+    height: 32px;
+    background: var(--teal);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .visa-step-content h4 { font-weight: 600; color: var(--deep); margin-bottom: 4px; }
+  .visa-step-content p { font-size: 13.5px; color: var(--muted); }
+
+  h2.sub { font-family: 'Playfair Display', serif; font-size: 26px; color: var(--deep); margin-bottom: 20px; margin-top: 40px; }
+  h2.sub:first-of-type { margin-top: 0; }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--sand-dark), transparent);
+    margin: 40px 0;
+  }
+
+  .booking-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 32px; }
+
+  .booking-card {
+    border: 1px solid var(--sand-dark);
+    border-radius: 12px;
+    padding: 20px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s;
+    display: block;
+  }
+
+  .booking-card:hover { border-color: var(--teal-light); box-shadow: 0 4px 20px rgba(42,157,143,0.12); transform: translateY(-2px); }
+
+  .booking-icon { font-size: 28px; margin-bottom: 10px; }
+  .booking-name { font-weight: 700; color: var(--deep); margin-bottom: 4px; }
+  .booking-desc { font-size: 12.5px; color: var(--muted); }
+  .booking-price { font-size: 13px; color: var(--teal); font-weight: 600; margin-top: 8px; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 60px 20px 40px; }
+    .section { padding: 40px 16px; }
+    .time-block { grid-template-columns: 1fr; }
+    .time-label { text-align: left; }
+    .rest-table { font-size: 12px; }
+    .rest-table th, .rest-table td { padding: 10px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">Complete Travel Guide · 2025</div>
+  <h1>Bali, <em>Indonesia</em></h1>
+  <p class="hero-sub">7-Day First-Timer's Itinerary · From India · Mid-Range to Luxury</p>
+  <div class="hero-pills">
+    <span class="pill gold">🇮🇩 Bali</span>
+    <span class="pill">✈️ India → Bali</span>
+    <span class="pill">📅 7 Days</span>
+    <span class="pill">🌤️ Best: Sep–Oct</span>
+    <span class="pill gold">💰 ₹45,000–₹1,20,000 est.</span>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav-tabs">
+  <button class="nav-tab active" onclick="showTab('itinerary')">📅 Itinerary</button>
+  <button class="nav-tab" onclick="showTab('restaurants')">🍽️ Restaurants</button>
+  <button class="nav-tab" onclick="showTab('hotels')">🏨 Hotels</button>
+  <button class="nav-tab" onclick="showTab('transport')">🚗 Transport</button>
+  <button class="nav-tab" onclick="showTab('budget')">💰 Budget</button>
+  <button class="nav-tab" onclick="showTab('bookings')">🔗 Bookings</button>
+  <button class="nav-tab" onclick="showTab('tips')">📌 Tips & Visa</button>
+  <button class="nav-tab" onclick="showTab('gems')">💎 Hidden Gems</button>
+</nav>
+
+<!-- ═══════════════════════════════════════ ITINERARY ═══ -->
+<section id="itinerary" class="section active">
+  <h1 class="section-title">7-Day <span>Bali</span> Itinerary</h1>
+  <p class="section-lead">Carefully grouped by geography to minimize travel time. Click each day to expand.</p>
+
+  <div class="alert-box">
+    <strong>🌤️ Best travel months from India:</strong> September–October (post-monsoon, lush green, fewer crowds, great prices). July–August is peak season — book everything 2–3 months in advance.
+  </div>
+
+  <!-- DAY 1 -->
+  <div class="day-card open">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">01</div>
+      <div class="day-info">
+        <h3>Arrival → Seminyak & Kuta Beach</h3>
+        <p>Settle in · Sunset beach · First Balinese dinner</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Morning</span></div>
+        <div class="time-content">
+          <h4>✈️ Arrive at Ngurah Rai International Airport (DPS)</h4>
+          <p>Flights from India (Delhi/Mumbai/Chennai) typically land morning–afternoon. Clear immigration, collect baggage. Get your on-arrival SIM card at the airport (Telkomsel or XL — ~₹600 for 10GB, 15 days). Exchange ~USD 100 at airport for initial cash; better rates available in town.</p>
+          <div class="activity-chips">
+            <span class="chip">🛬 Arrival</span>
+            <span class="chip">📱 Buy SIM Card</span>
+            <span class="chip">💱 Currency Exchange</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Afternoon</span></div>
+        <div class="time-content">
+          <h4>🏨 Check in to Seminyak Hotel · Rest & Explore Seminyak Square</h4>
+          <p>Check in (most hotels allow early check-in). Freshen up. Take a stroll down Seminyak's main strip — Jalan Kayu Aya (Eat Street). Browse boutiques, art galleries. <strong>~2 hrs</strong></p>
+          <div class="activity-chips">
+            <span class="chip">🏨 Hotel Check-in</span>
+            <span class="chip">🛍️ Seminyak Square</span>
+            <span class="chip">🎨 Art Galleries</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🌅 Seminyak Beach Sunset + Potato Head Beach Club</h4>
+          <p>Head to Seminyak Beach for the famous Bali sunset (~5:30–6:30 PM). Grab a sunset cocktail at <strong>Ku De Ta</strong> or <strong>Potato Head Beach Club</strong>. This is your first Bali sunset — magical! Evening dinner at a local Warung. Travel: 5-min walk from hotel.</p>
+          <div class="activity-chips">
+            <span class="chip orange">🌅 Sunset 5:30 PM</span>
+            <span class="chip">🍹 Beach Club</span>
+            <span class="chip green">🍜 Warung Dinner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 2 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">02</div>
+      <div class="day-info">
+        <h3>Uluwatu Temple & Kecak Fire Dance</h3>
+        <p>Clifftop temple · Cultural performance · Jimbaran seafood</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Morning</span></div>
+        <div class="time-content">
+          <h4>🌊 Bingin Beach & Padang Padang Beach</h4>
+          <p>Leave by 8 AM. Bingin Beach: dramatic cliffs, turquoise water, hidden staircase. Perfect for photos & swimming. Then Padang Padang (used in "Eat, Pray, Love" film). ~1.5 hrs total. <strong>Travel:</strong> 25 min south from Seminyak by driver.</p>
+          <div class="activity-chips">
+            <span class="chip">🏖️ Bingin Beach</span>
+            <span class="chip orange">📸 Padang Padang</span>
+            <span class="chip green">🎬 Film Location</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Afternoon</span></div>
+        <div class="time-content">
+          <h4>🛕 Uluwatu Temple (Pura Luhur Uluwatu)</h4>
+          <p>Arrive by 3:30 PM — good timing before sunset performance. Rent sarong at entrance (mandatory, ~IDR 20K). Walk the cliff path — 70m above the Indian Ocean. Spot the sacred monkeys (hold your belongings tight!). <strong>~1.5 hrs.</strong></p>
+          <div class="activity-chips">
+            <span class="chip">🛕 Ancient Temple</span>
+            <span class="chip orange">🐒 Monkey Warning!</span>
+            <span class="chip">👘 Sarong Required</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🔥 Kecak Fire Dance Sunset Show + Jimbaran Seafood</h4>
+          <p><strong>Kecak Dance at Uluwatu (6 PM, ~1 hr):</strong> UNESCO-listed fire dance performance against the sunset backdrop. One of Bali's most iconic experiences. Tickets: ~IDR 150,000/person (~₹800). After, drive to <strong>Jimbaran Bay</strong> for fresh grilled seafood dinner on the beach. ~30 min drive.</p>
+          <div class="activity-chips">
+            <span class="chip orange">🔥 Kecak Dance 6 PM</span>
+            <span class="chip">🦞 Jimbaran Seafood</span>
+            <span class="chip green">🌙 Beach Dinner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 3 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">03</div>
+      <div class="day-info">
+        <h3>Nusa Penida Full Day Trip</h3>
+        <p>Island hopping · Kelingking Beach · Broken Beach · Angel Billabong</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Early AM</span></div>
+        <div class="time-content">
+          <h4>⛵ Fast Boat from Sanur Harbour</h4>
+          <p>Leave hotel by 6 AM. Drive to Sanur (~35 min). Fast boat departs 7:30–8 AM. Journey: 45 min to Nusa Penida. Book a <strong>full-day tour package</strong> (includes transport on island + guide). Cost: ~IDR 500,000–800,000 (~₹2,700–₹4,300). Boat ticket: ~IDR 200,000 round trip.</p>
+          <div class="activity-chips">
+            <span class="chip">⛵ Fast Boat 7:30 AM</span>
+            <span class="chip">📍 Sanur Harbour</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Full Day</span></div>
+        <div class="time-content">
+          <h4>📍 Kelingking Beach → Broken Beach → Angel Billabong → Crystal Bay</h4>
+          <p><strong>Kelingking Beach (T-Rex Cliff):</strong> Bali's most photographed viewpoint. Steep 45-min hike down to beach (optional). Stunning! ~1.5 hrs. <br><strong>Broken Beach (Pasih Uug):</strong> Natural arch over the ocean. ~45 min. <br><strong>Angel Billabong:</strong> Natural infinity pool in rock formations. ~45 min. <br><strong>Crystal Bay:</strong> Snorkeling with mola mola (sunfish, seasonal) & manta rays. ~1 hr.</p>
+          <div class="activity-chips">
+            <span class="chip orange">📸 Kelingking Viewpoint</span>
+            <span class="chip">🌊 Broken Beach</span>
+            <span class="chip green">🐠 Crystal Bay Snorkel</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>⛵ Return to Bali + Dinner at Sanur</h4>
+          <p>Last boat back ~5 PM. Arrive Sanur ~5:45 PM. Dinner at Sanur beachside restaurants. Drive back to hotel. <strong>Pro tip:</strong> Book Nusa Penida tour in advance — it sells out!</p>
+          <div class="activity-chips">
+            <span class="chip">⛵ Return 5 PM</span>
+            <span class="chip green">🍽️ Sanur Dinner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 4 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">04</div>
+      <div class="day-info">
+        <h3>Move to Ubud · Rice Terraces · Monkey Forest</h3>
+        <p>Cultural heart of Bali · Tegallalang · Sacred forest</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Morning</span></div>
+        <div class="time-content">
+          <h4>🌿 Check out Seminyak → Drive to Ubud (1.5 hrs)</h4>
+          <p>Depart by 9 AM. En route, stop at <strong>Tanah Lot Temple</strong> — iconic sea temple on a rock, best at low tide. ~1.5 hrs visit. Arrive Ubud for lunch. Check in to your Ubud accommodation. <strong>Drive: 30 min Seminyak → Tanah Lot, then 45 min to Ubud.</strong></p>
+          <div class="activity-chips">
+            <span class="chip">🛕 Tanah Lot Temple</span>
+            <span class="chip orange">🌊 Sea Temple</span>
+            <span class="chip">📸 Iconic Photo Stop</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Afternoon</span></div>
+        <div class="time-content">
+          <h4>🐒 Sacred Monkey Forest Sanctuary + Ubud Palace</h4>
+          <p><strong>Monkey Forest (~2 hrs):</strong> Home to 700+ Balinese long-tailed macaques. 3 ancient temples inside. Entry: IDR 80,000 (~₹430). Hold bags tight! <br><strong>Ubud Palace (Puri Saren):</strong> 17th century royal palace, free entry, beautiful architecture. Walk the Ubud Art Market nearby. ~1 hr.</p>
+          <div class="activity-chips">
+            <span class="chip">🐒 Monkey Forest</span>
+            <span class="chip green">👑 Ubud Palace</span>
+            <span class="chip">🛍️ Art Market</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🌾 Tegallalang Rice Terraces at Golden Hour + Traditional Dance</h4>
+          <p><strong>Tegallalang (4:30–6 PM):</strong> UNESCO-listed rice terraces. Best light for photos at late afternoon. Pay IDR 15,000 donation at entry. Try the famous "swing over the rice fields" ~IDR 150K. Evening: watch <strong>Legong or Barong Dance</strong> at Ubud Palace courtyard (~7:30 PM, tickets IDR 100K).</p>
+          <div class="activity-chips">
+            <span class="chip orange">📸 Rice Terrace Swing</span>
+            <span class="chip green">🌾 Golden Hour</span>
+            <span class="chip">💃 Legong Dance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 5 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">05</div>
+      <div class="day-info">
+        <h3>Mount Batur Sunrise Trek + Tirta Empul</h3>
+        <p>Active volcano · Sunrise at 1,717m · Holy water temple</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">2 AM</span></div>
+        <div class="time-content">
+          <h4>🌋 Mount Batur Sunrise Trek (Optional but Highly Recommended)</h4>
+          <p>Wake up 2 AM. Guide picks up from hotel ~3 AM. 2-hour hike up active volcano (1,717m). Reach summit by 5:30 AM for <strong>one of the world's great sunrises</strong>. Cook eggs in volcanic steam! Descend by 9 AM. Cost: ~IDR 400,000–600,000 incl. guide (~₹2,200–₹3,200). <strong>Book in advance.</strong> Physical fitness required (moderate difficulty).</p>
+          <div class="activity-chips">
+            <span class="chip orange">🌋 Volcano Trek</span>
+            <span class="chip">🌅 Sunrise 5:30 AM</span>
+            <span class="chip green">🥚 Volcanic Eggs</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Midday</span></div>
+        <div class="time-content">
+          <h4>💧 Tirta Empul Holy Spring Temple</h4>
+          <p>After descent, drive 45 min to <strong>Tirta Empul</strong> — Bali's most sacred water temple (962 AD). Participate in the authentic <strong>melukat purification ritual</strong> — wade through sacred spring pools. Entry: IDR 50,000. Sarong required. Bring a change of clothes for the purification. ~2 hrs. Then rest back at hotel.</p>
+          <div class="activity-chips">
+            <span class="chip">🛕 Holy Temple 962 AD</span>
+            <span class="chip green">💧 Purification Ritual</span>
+            <span class="chip">👘 Bring Change of Clothes</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🛁 Spa & Relaxation in Ubud</h4>
+          <p>You've earned it! Ubud is Bali's spa capital. Book a <strong>2-hr traditional Balinese massage + flower bath</strong> at Karsa Spa or Tjampuhan Spa. Cost: ~IDR 350,000–600,000 (~₹1,900–₹3,200). Evening: dinner at one of Ubud's organic cafes.</p>
+          <div class="activity-chips">
+            <span class="chip orange">💆 Balinese Massage</span>
+            <span class="chip">🌸 Flower Bath</span>
+            <span class="chip green">🌿 Organic Dinner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 6 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">06</div>
+      <div class="day-info">
+        <h3>Waterfalls Day + Sidemen Valley</h3>
+        <p>Tegenungan · Sekumpul · Hidden valley views</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Morning</span></div>
+        <div class="time-content">
+          <h4>🌊 Tegenungan Waterfall + Kanto Lampo Waterfall</h4>
+          <p><strong>Tegenungan (~8 AM):</strong> Most accessible Bali waterfall, 20 min from Ubud. Strong flow, great for swimming. Entry IDR 20,000. Arrive early to beat crowds. ~1.5 hrs.<br><strong>Kanto Lampo (hidden gem):</strong> 10 min away, less touristy, beautiful cascade over rock face. Entry IDR 10,000. ~45 min.</p>
+          <div class="activity-chips">
+            <span class="chip">🌊 Tegenungan Falls</span>
+            <span class="chip orange">💦 Kanto Lampo</span>
+            <span class="chip green">🏊 Swimming</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Afternoon</span></div>
+        <div class="time-content">
+          <h4>🌿 Sidemen Valley + Lempuyang Temple (Gates of Heaven)</h4>
+          <p><strong>Lempuyang Temple:</strong> The iconic "Gates of Heaven" split gate with Mount Agung reflection. Lines can be long — arrive by 11 AM. Entry IDR 100,000. Sarong required. ~2 hrs. Then drive through <strong>Sidemen Valley</strong> — stunning terraced rice fields, traditional villages, weaving workshops. Often missed by tourists.</p>
+          <div class="activity-chips">
+            <span class="chip orange">📸 Gates of Heaven</span>
+            <span class="chip green">🌾 Sidemen Valley</span>
+            <span class="chip">🧶 Weaving Workshops</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🌅 Penglipuran Village + Return to Ubud</h4>
+          <p><strong>Penglipuran:</strong> "Cleanest village in the world" — preserved traditional Balinese village. Bamboo forest, traditional homes, no vehicles allowed. Entry IDR 40,000. ~1 hr. Drive back to Ubud for final night. Dinner on Ubud's famous "Jalan Dewi Sita" restaurant row.</p>
+          <div class="activity-chips">
+            <span class="chip">🏘️ Traditional Village</span>
+            <span class="chip green">🎋 Bamboo Forest</span>
+            <span class="chip orange">🍽️ Ubud Dining</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DAY 7 -->
+  <div class="day-card">
+    <div class="day-header" onclick="toggleDay(this)">
+      <div class="day-number">07</div>
+      <div class="day-info">
+        <h3>Canggu Vibes + Departure</h3>
+        <p>Surfer town · Final shopping · Airport</p>
+      </div>
+      <div class="day-toggle">▾</div>
+    </div>
+    <div class="day-body">
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag">Morning</span></div>
+        <div class="time-content">
+          <h4>☕ Ubud Final Morning + Checkout</h4>
+          <p>Wake up early for a final walk through Ubud. Visit the <strong>Ubud Morning Market</strong> (6–8 AM, before it closes) — most authentic local market in Bali. Pick up fresh tropical fruits, local snacks, sarongs. Check out by 11 AM.</p>
+          <div class="activity-chips">
+            <span class="chip">🛒 Morning Market</span>
+            <span class="chip green">🍍 Tropical Fruits</span>
+            <span class="chip">🧳 Checkout</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag noon">Afternoon</span></div>
+        <div class="time-content">
+          <h4>🏄 Canggu — Batu Bolong Beach + Echo Beach</h4>
+          <p>Drive to Canggu (~1.5 hrs from Ubud). Bali's hippest neighbourhood. <strong>Batu Bolong Beach:</strong> watch surfers, cool beachside cafes, chilled vibe. <strong>Echo Beach:</strong> rugged surf beach, cocktails at beach bars. Perfect for final Bali photos. ~2–3 hrs.</p>
+          <div class="activity-chips">
+            <span class="chip">🏄 Surf Watching</span>
+            <span class="chip orange">📸 Canggu Aesthetic</span>
+            <span class="chip green">🍹 Final Cocktail</span>
+          </div>
+        </div>
+      </div>
+      <div class="time-block">
+        <div class="time-label"><span class="time-tag eve">Evening</span></div>
+        <div class="time-content">
+          <h4>🛍️ Last Shopping + Airport Transfer</h4>
+          <p>Final souvenir shopping at <strong>Seminyak</strong> or <strong>Kuta Art Market</strong>. Classic buys: Batik fabric, silver jewellery, woodcarvings, Bali coffee, Lulur body scrub. Head to airport 3 hours before departure. Bali → India flights typically depart late evening. Safe travels!</p>
+          <div class="activity-chips">
+            <span class="chip">🛍️ Souvenir Shopping</span>
+            <span class="chip green">✈️ Departure</span>
+            <span class="chip orange">💛 Goodbye Bali</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ RESTAURANTS ═══ -->
+<section id="restaurants" class="section">
+  <h1 class="section-title">Food & <span>Dining</span></h1>
+  <p class="section-lead">Curated restaurants, warungs, and cafes — from cheap local eats to fine dining. Prices in IDR (÷ 185 = approximate ₹ value).</p>
+
+  <h2 class="sub">🌿 Ubud — Cultural Food Scene</h2>
+  <table class="rest-table">
+    <thead>
+      <tr><th>Restaurant</th><th>Cuisine</th><th>Price / Person</th><th>Rating</th><th>Known For</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="rest-name">Locavore</div><div class="rest-type">Fine Dining</div></td>
+        <td>Modern Balinese / Farm-to-Table</td>
+        <td><span class="price-tag">IDR 1.2–2M</span></td>
+        <td><span class="stars">★★★★★</span> 4.8</td>
+        <td>Tasting menu using only local Indonesian ingredients. Asia's 50 Best Restaurants list. Book 2 weeks ahead.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Warung Babi Guling Ibu Oka</div><div class="rest-type">Local Warung</div></td>
+        <td>Balinese (Suckling Pig)</td>
+        <td><span class="price-tag">IDR 60–80K</span></td>
+        <td><span class="stars">★★★★</span> 4.5</td>
+        <td>Babi guling (spit-roasted suckling pig) — Bali's most iconic dish. Featured by Anthony Bourdain. Lines out the door.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Clear Cafe</div><div class="rest-type">Health / Veg-Friendly</div></td>
+        <td>Raw, Vegan, Organic</td>
+        <td><span class="price-tag">IDR 80–150K</span></td>
+        <td><span class="stars">★★★★</span> 4.4</td>
+        <td>Gorgeous jungle-view setting, excellent smoothie bowls, vegan nasi goreng. Very Instagram-worthy.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Kafe Batan Waru</div><div class="rest-type">Casual Balinese</div></td>
+        <td>Indonesian & Western</td>
+        <td><span class="price-tag">IDR 60–100K</span></td>
+        <td><span class="stars">★★★★</span> 4.4</td>
+        <td>Best nasi campur (rice with mixed sides) in Ubud. Central location, outdoor seating, great prices.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sub">🏖️ Seminyak / Kuta — Beach & Party Zone</h2>
+  <table class="rest-table">
+    <thead>
+      <tr><th>Restaurant</th><th>Cuisine</th><th>Price / Person</th><th>Rating</th><th>Known For</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="rest-name">Ku De Ta</div><div class="rest-type">Fine Dining / Beach Club</div></td>
+        <td>Modern International</td>
+        <td><span class="price-tag">IDR 300–600K</span></td>
+        <td><span class="stars">★★★★</span> 4.3</td>
+        <td>Bali's original luxury beach club. Perfect sunset cocktails, incredible ocean views, DJ sets.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Naughty Nuri's Warung</div><div class="rest-type">Casual BBQ</div></td>
+        <td>BBQ Ribs / Local</td>
+        <td><span class="price-tag">IDR 100–200K</span></td>
+        <td><span class="stars">★★★★</span> 4.4</td>
+        <td>Famous for margaritas & BBQ pork ribs. Tiny, packed, legendary. A Bali institution since 1995.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Biku</div><div class="rest-type">Instagrammable Cafe</div></td>
+        <td>Asian Fusion / Afternoon Tea</td>
+        <td><span class="price-tag">IDR 150–300K</span></td>
+        <td><span class="stars">★★★★★</span> 4.5</td>
+        <td>Set in a 1930s joglo (Javanese house). Stunning vintage decor. Best afternoon tea in Bali.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">La Lucciola</div><div class="rest-type">Fine Dining</div></td>
+        <td>Italian / Mediterranean</td>
+        <td><span class="price-tag">IDR 250–500K</span></td>
+        <td><span class="stars">★★★★</span> 4.3</td>
+        <td>Beachfront fine dining. Romantic sunset dinner spot. Excellent pasta & fresh seafood.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sub">🐚 Uluwatu / Jimbaran</h2>
+  <table class="rest-table">
+    <thead>
+      <tr><th>Restaurant</th><th>Cuisine</th><th>Price / Person</th><th>Rating</th><th>Known For</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="rest-name">Menega Cafe (Jimbaran)</div><div class="rest-type">Seafood Warung</div></td>
+        <td>Grilled Seafood</td>
+        <td><span class="price-tag">IDR 150–350K</span></td>
+        <td><span class="stars">★★★★</span> 4.4</td>
+        <td>Tables on the sand, live grilling, freshest catch of the day. Grilled lobster, prawns, fish by weight.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Single Fin</div><div class="rest-type">Clifftop Bar & Restaurant</div></td>
+        <td>Western / Pizza / Bar</td>
+        <td><span class="price-tag">IDR 120–250K</span></td>
+        <td><span class="stars">★★★★</span> 4.4</td>
+        <td>Best view in Uluwatu — directly over Suluban surf break. Legendary Sunday sessions with DJs.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Il Lido Uluwatu</div><div class="rest-type">Fine Dining</div></td>
+        <td>Italian</td>
+        <td><span class="price-tag">IDR 350–700K</span></td>
+        <td><span class="stars">★★★★★</span> 4.6</td>
+        <td>Hilltop infinity pool setting. Most romantic dinner in Uluwatu. Exceptional views at sunset.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sub">🏄 Canggu — Hipster Heaven</h2>
+  <table class="rest-table">
+    <thead>
+      <tr><th>Restaurant</th><th>Cuisine</th><th>Price / Person</th><th>Rating</th><th>Known For</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><div class="rest-name">Sensorium</div><div class="rest-type">Instagrammable Cafe</div></td>
+        <td>Brunch / Smoothie Bowls</td>
+        <td><span class="price-tag">IDR 80–150K</span></td>
+        <td><span class="stars">★★★★★</span> 4.6</td>
+        <td>Bali's most aesthetic cafe. Spiral staircase, tropical plants, incredible acai bowls.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">The Shady Shack</div><div class="rest-type">Vegan / Plant-Based</div></td>
+        <td>100% Vegan</td>
+        <td><span class="price-tag">IDR 80–140K</span></td>
+        <td><span class="stars">★★★★★</span> 4.7</td>
+        <td>Best vegan food in Bali. Rice paddies view, incredible mushroom tacos & plant-based burgers.</td>
+      </tr>
+      <tr>
+        <td><div class="rest-name">Old Man's</div><div class="rest-type">Beach Bar / Restaurant</div></td>
+        <td>Western / Bar Food</td>
+        <td><span class="price-tag">IDR 100–200K</span></td>
+        <td><span class="stars">★★★★</span> 4.3</td>
+        <td>Canggu's most popular spot. Beachfront, great burgers, legendary Bintang beer, surf vibes.</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ═══════════════════════════════════════ HOTELS ═══ -->
+<section id="hotels" class="section">
+  <h1 class="section-title">Where to <span>Stay</span></h1>
+  <p class="section-lead">Best areas by night, with handpicked hotels across budget levels. Book directly or via Booking.com for best rates.</p>
+
+  <h2 class="sub">🌿 Ubud (Nights 4–6) — Cultural Immersion</h2>
+  <div class="hotel-grid">
+    <div class="hotel-card">
+      <div class="hotel-top">
+        <div class="hotel-area">Ubud, Bali</div>
+        <div class="hotel-name">Bisma Eight</div>
+        <div class="hotel-tier">Luxury</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹18,000–28,000 <span>/night</span></div>
+        <div class="hotel-desc">Stunning infinity pool overlooking Campuhan Ridge. Jungle villa rooms with private plunge pools. Exceptional service & spa.</div>
+        <div class="hotel-best">✓ Best for: Honeymoon, luxury seekers</div>
+        <a href="https://www.booking.com/hotel/id/bisma-eight-ubud.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: var(--teal-light);">
+        <div class="hotel-area">Ubud, Bali</div>
+        <div class="hotel-name">Komaneka at Bisma</div>
+        <div class="hotel-tier">Luxury</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹22,000–35,000 <span>/night</span></div>
+        <div class="hotel-desc">Award-winning boutique resort in the forest. All-villa property with forest views and a spectacular cliff-edge pool.</div>
+        <div class="hotel-best">✓ Best for: Couples, special occasions</div>
+        <a href="https://www.booking.com/hotel/id/komaneka-at-bisma.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: var(--sage);">
+        <div class="hotel-area">Ubud, Bali</div>
+        <div class="hotel-name">Alaya Resort Ubud</div>
+        <div class="hotel-tier">Mid-Range</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹8,000–14,000 <span>/night</span></div>
+        <div class="hotel-desc">Central location near Ubud Palace. Beautiful Balinese architecture, pool, good breakfast included. Excellent value.</div>
+        <div class="hotel-best">✓ Best for: First-timers, central access</div>
+        <a href="https://www.booking.com/hotel/id/alaya-resort-ubud.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sub">🏖️ Seminyak (Nights 1–3) — Beach & Buzz</h2>
+  <div class="hotel-grid">
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: #2C3E6B;">
+        <div class="hotel-area">Seminyak, Bali</div>
+        <div class="hotel-name">The Layar</div>
+        <div class="hotel-tier">Luxury</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹30,000–55,000 <span>/night</span></div>
+        <div class="hotel-desc">All-private-pool villa resort. Each villa has its own pool, butler service, and tropical garden. Bali's premier private villa experience.</div>
+        <div class="hotel-best">✓ Best for: Luxury villa experience</div>
+        <a href="https://www.booking.com/hotel/id/the-layar.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: var(--rust);">
+        <div class="hotel-area">Seminyak, Bali</div>
+        <div class="hotel-name">W Bali – Seminyak</div>
+        <div class="hotel-tier">Luxury</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹20,000–38,000 <span>/night</span></div>
+        <div class="hotel-desc">Iconic beachfront hotel. Direct beach access, spectacular infinity pool, acclaimed WooBar for sunset cocktails.</div>
+        <div class="hotel-best">✓ Best for: Party-goers, beach lovers</div>
+        <a href="https://www.booking.com/hotel/id/w-bali-seminyak.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: #5A4A6B;">
+        <div class="hotel-area">Seminyak, Bali</div>
+        <div class="hotel-name">Katamama Hotel</div>
+        <div class="hotel-tier">Mid-Range</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹10,000–18,000 <span>/night</span></div>
+        <div class="hotel-desc">Boutique hotel by Potato Head. Indonesian artisan craftsmanship, only 58 suites. Soulful, handcrafted luxury at mid-range prices.</div>
+        <div class="hotel-best">✓ Best for: Design lovers, boutique feel</div>
+        <a href="https://www.booking.com/hotel/id/katamama.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sub">🌊 Uluwatu (Optional) — Clifftop Drama</h2>
+  <div class="hotel-grid">
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: #1A3A2A;">
+        <div class="hotel-area">Uluwatu, Bali</div>
+        <div class="hotel-name">Alila Villas Uluwatu</div>
+        <div class="hotel-tier">Ultra Luxury</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹45,000–90,000 <span>/night</span></div>
+        <div class="hotel-desc">Bali's most dramatic property. Cliffside infinity pools facing the Indian Ocean. Architectural masterpiece. Truly unforgettable.</div>
+        <div class="hotel-best">✓ Best for: Once-in-a-lifetime experience</div>
+        <a href="https://www.booking.com/hotel/id/alila-villas-uluwatu.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-top" style="background: #3A2A1A;">
+        <div class="hotel-area">Uluwatu, Bali</div>
+        <div class="hotel-name">Bukit Vista Cliff Hostel</div>
+        <div class="hotel-tier">Budget</div>
+      </div>
+      <div class="hotel-body">
+        <div class="hotel-price">₹1,800–3,500 <span>/night</span></div>
+        <div class="hotel-desc">Budget option with surprisingly good views. Social atmosphere, surf crowd, great for solo travelers. Clean and well-managed.</div>
+        <div class="hotel-best">✓ Best for: Backpackers, solo travelers</div>
+        <a href="https://www.booking.com/hotel/id/bukit-vista-cliff-hostel.html" target="_blank" class="hotel-link">Book on Booking.com →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ TRANSPORT ═══ -->
+<section id="transport" class="section">
+  <h1 class="section-title">Getting <span>Around</span></h1>
+  <p class="section-lead">Bali has no public transport worth using. Here's everything you need to know.</p>
+
+  <div class="transport-grid">
+    <div class="transport-card">
+      <div class="transport-icon">🚗</div>
+      <div class="transport-name">Private Driver (Recommended)</div>
+      <div class="transport-cost">IDR 400–600K/day (~₹2,200–3,200)</div>
+      <div class="transport-desc">Best for first-timers. Full day with AC car, driver waits at each stop. Book via WhatsApp or hotels. Negotiate in advance.</div>
+    </div>
+    <div class="transport-card">
+      <div class="transport-icon">🛵</div>
+      <div class="transport-name">Scooter Rental</div>
+      <div class="transport-cost">IDR 60–100K/day (~₹325–540)</div>
+      <div class="transport-desc">Most popular for experienced riders. Freedom to explore. Need international license. Bali traffic can be intense — not for beginners.</div>
+    </div>
+    <div class="transport-card">
+      <div class="transport-icon">📱</div>
+      <div class="transport-name">Grab / Gojek App</div>
+      <div class="transport-cost">IDR 30–80K per ride</div>
+      <div class="transport-desc">Southeast Asia's Uber. Reliable, metered pricing. Works in all major areas. Best for single-location trips. Download before landing!</div>
+    </div>
+    <div class="transport-card">
+      <div class="transport-icon">🚕</div>
+      <div class="transport-name">Blue Bird Taxi</div>
+      <div class="transport-cost">IDR 10K flag fall + meter</div>
+      <div class="transport-desc">Only use Blue Bird (blue cars with bird logo). Metered, honest. Avoid unmarked taxis — they overcharge massively.</div>
+    </div>
+    <div class="transport-card">
+      <div class="transport-icon">⛵</div>
+      <div class="transport-name">Fast Boat (Nusa Penida)</div>
+      <div class="transport-cost">IDR 150–250K (~₹800–1350) one-way</div>
+      <div class="transport-desc">From Sanur or Padang Bai harbour. 30–45 min journey. Multiple operators. Book in advance for peak season.</div>
+    </div>
+    <div class="transport-card">
+      <div class="transport-icon">✈️</div>
+      <div class="transport-name">Flights to Bali (from India)</div>
+      <div class="transport-cost">₹12,000–35,000 return</div>
+      <div class="transport-desc">Direct: Air Asia (Kolkata), IndiGo, Batik Air. Via Singapore/KL: Air India, Singapore Airlines. Best prices: 2–3 months ahead.</div>
+    </div>
+  </div>
+
+  <div class="alert-box">
+    <strong>⚠️ Key Transport Tips:</strong> Always agree on the price BEFORE getting in any non-app vehicle. Scooters: wear a helmet always (it's the law + dangerous otherwise). For day trips to temples, hiring a private driver for the day (IDR 450K–550K) is the smartest and most comfortable option.
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ BUDGET ═══ -->
+<section id="budget" class="section">
+  <h1 class="section-title">Budget <span>Breakdown</span></h1>
+  <p class="section-lead">Estimated costs for 7 days from India. All costs in IDR; ÷185 for approximate ₹ equivalent. Excludes flights.</p>
+
+  <h2 class="sub">📊 Daily Cost Estimate (Per Person)</h2>
+  <table class="budget-table">
+    <thead>
+      <tr><th>Category</th><th><span class="budget-tier b">Budget</span></th><th><span class="budget-tier m">Mid-Range</span></th><th><span class="budget-tier l">Luxury</span></th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>🏨 Accommodation</strong></td>
+        <td>₹1,500–3,000</td>
+        <td>₹5,000–12,000</td>
+        <td>₹18,000–50,000</td>
+      </tr>
+      <tr>
+        <td><strong>🍽️ Food (3 meals)</strong></td>
+        <td>₹600–1,200</td>
+        <td>₹1,500–3,500</td>
+        <td>₹4,000–10,000</td>
+      </tr>
+      <tr>
+        <td><strong>🚗 Transport</strong></td>
+        <td>₹500–1,000</td>
+        <td>₹1,500–2,500</td>
+        <td>₹3,000–6,000</td>
+      </tr>
+      <tr>
+        <td><strong>🎟️ Activities & Entry</strong></td>
+        <td>₹300–700</td>
+        <td>₹800–2,000</td>
+        <td>₹3,000–8,000</td>
+      </tr>
+      <tr>
+        <td><strong>🛍️ Shopping & Misc</strong></td>
+        <td>₹300–500</td>
+        <td>₹500–1,500</td>
+        <td>₹2,000–10,000</td>
+      </tr>
+      <tr class="total-row">
+        <td><strong>TOTAL / DAY</strong></td>
+        <td><strong>₹3,200–6,400</strong></td>
+        <td><strong>₹9,300–21,500</strong></td>
+        <td><strong>₹30,000–84,000</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sub">✈️ Total 7-Day Trip Estimate (Per Person, Excluding Flights)</h2>
+  <table class="budget-table">
+    <thead>
+      <tr><th>Budget Level</th><th>7-Day Total</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="budget-tier b">Budget Backpacker</span></td>
+        <td><strong>₹22,000–45,000</strong></td>
+        <td>Hostels, warungs, scooter, skip luxury activities</td>
+      </tr>
+      <tr>
+        <td><span class="budget-tier m">Mid-Range Traveller</span></td>
+        <td><strong>₹65,000–1,50,000</strong></td>
+        <td>3-star hotels, mix of restaurants, private driver some days</td>
+      </tr>
+      <tr>
+        <td><span class="budget-tier l">Luxury</span></td>
+        <td><strong>₹2,10,000–5,90,000</strong></td>
+        <td>Villas, fine dining, private tours, spa every day</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sub">✈️ Flights from India (Return)</h2>
+  <table class="budget-table">
+    <thead>
+      <tr><th>Route</th><th>Economy (Budget)</th><th>Business Class</th><th>Best Booking Window</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Delhi / Mumbai → Bali (Direct/1-stop)</td>
+        <td>₹18,000–35,000</td>
+        <td>₹80,000–1,80,000</td>
+        <td>2–4 months in advance</td>
+      </tr>
+      <tr>
+        <td>Bangalore / Chennai → Bali</td>
+        <td>₹15,000–28,000</td>
+        <td>₹70,000–1,50,000</td>
+        <td>via Kuala Lumpur or Singapore</td>
+      </tr>
+      <tr>
+        <td>Kolkata → Bali (Air Asia Direct)</td>
+        <td>₹12,000–22,000</td>
+        <td>N/A</td>
+        <td>Best value route from India</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ═══════════════════════════════════════ BOOKINGS ═══ -->
+<section id="bookings" class="section">
+  <h1 class="section-title">Booking <span>Links</span></h1>
+  <p class="section-lead">Direct links to book key activities, tours, and platforms. Always compare prices across platforms.</p>
+
+  <h2 class="sub">🎫 Activities & Tours</h2>
+  <div class="booking-grid">
+    <a href="https://www.klook.com/en-US/activity/82897-nusa-penida-tour-bali/" target="_blank" class="booking-card">
+      <div class="booking-icon">🏝️</div>
+      <div class="booking-name">Nusa Penida Full Day Tour</div>
+      <div class="booking-desc">Klook — includes boat + island transport + guide. Highly rated, instant confirmation.</div>
+      <div class="booking-price">From ~₹2,500/person</div>
+    </a>
+    <a href="https://www.klook.com/en-US/activity/2208-mount-batur-sunrise-trekking-bali/" target="_blank" class="booking-card">
+      <div class="booking-icon">🌋</div>
+      <div class="booking-name">Mount Batur Sunrise Trek</div>
+      <div class="booking-desc">Klook — certified guide, breakfast at summit included, hotel pickup.</div>
+      <div class="booking-price">From ~₹2,200/person</div>
+    </a>
+    <a href="https://www.getyourguide.com/bali-l353/kecak-fire-dance-uluwatu-temple-t388984/" target="_blank" class="booking-card">
+      <div class="booking-icon">🔥</div>
+      <div class="booking-name">Kecak Dance at Uluwatu</div>
+      <div class="booking-desc">GetYourGuide — reserved seating, skip the line, evening show at 6 PM.</div>
+      <div class="booking-price">From ~₹800/person</div>
+    </a>
+    <a href="https://www.klook.com/en-US/activity/2209-bali-white-water-rafting/" target="_blank" class="booking-card">
+      <div class="booking-icon">🚣</div>
+      <div class="booking-name">Ayung River White Water Rafting</div>
+      <div class="booking-desc">Klook — class II–III rapids through jungle. Hotel pickup, equipment, lunch included.</div>
+      <div class="booking-price">From ~₹1,800/person</div>
+    </a>
+    <a href="https://www.airbnb.com/s/Bali/experiences" target="_blank" class="booking-card">
+      <div class="booking-icon">🍳</div>
+      <div class="booking-name">Balinese Cooking Class</div>
+      <div class="booking-desc">Airbnb Experiences — market visit + cook 5 dishes + eat your meal. 4-hour session.</div>
+      <div class="booking-price">From ~₹2,500/person</div>
+    </a>
+    <a href="https://www.klook.com/en-US/activity/7040-tanah-lot-sunset-tour-bali/" target="_blank" class="booking-card">
+      <div class="booking-icon">🛕</div>
+      <div class="booking-name">Tanah Lot Sunset Tour</div>
+      <div class="booking-desc">Klook — guided evening tour to Bali's most photogenic sea temple.</div>
+      <div class="booking-price">From ~₹1,200/person</div>
+    </a>
+  </div>
+
+  <h2 class="sub">🏨 Hotel Booking Platforms</h2>
+  <div class="booking-grid">
+    <a href="https://www.booking.com/region/id/bali.html" target="_blank" class="booking-card">
+      <div class="booking-icon">🌐</div>
+      <div class="booking-name">Booking.com — Bali</div>
+      <div class="booking-desc">Best selection, free cancellation options, instant confirmation. Great for last-minute deals.</div>
+      <div class="booking-price">widest price range available</div>
+    </a>
+    <a href="https://www.agoda.com/en-in/country/indonesia.html" target="_blank" class="booking-card">
+      <div class="booking-icon">🏨</div>
+      <div class="booking-name">Agoda — Best for Asia</div>
+      <div class="booking-desc">Often cheaper than Booking.com for Southeast Asia. Use for villas and boutique resorts.</div>
+      <div class="booking-price">Often 10–20% cheaper</div>
+    </a>
+    <a href="https://www.airbnb.com/bali-indonesia/stays" target="_blank" class="booking-card">
+      <div class="booking-icon">🏡</div>
+      <div class="booking-name">Airbnb — Private Villas</div>
+      <div class="booking-desc">Best for private villa rentals in Ubud & Canggu. Great for groups of 3–6.</div>
+      <div class="booking-price">Often better value for groups</div>
+    </a>
+  </div>
+
+  <h2 class="sub">✈️ Flight Search</h2>
+  <div class="booking-grid">
+    <a href="https://www.skyscanner.co.in/flights-to/dps/cheap-flights-to-bali-ngurah-rai-airport.html" target="_blank" class="booking-card">
+      <div class="booking-icon">✈️</div>
+      <div class="booking-name">Skyscanner — India to Bali</div>
+      <div class="booking-desc">Compare all airlines and routes. Use "Whole Month" view to find cheapest travel dates.</div>
+      <div class="booking-price">₹12,000–35,000 return</div>
+    </a>
+    <a href="https://www.google.com/travel/flights?q=flights+from+india+to+bali" target="_blank" class="booking-card">
+      <div class="booking-icon">🔍</div>
+      <div class="booking-name">Google Flights</div>
+      <div class="booking-desc">Price calendar view, fare alerts, best for tracking deals over time.</div>
+      <div class="booking-price">Set price alerts for best deals</div>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ TIPS ═══ -->
+<section id="tips" class="section">
+  <h1 class="section-title">Travel <span>Tips</span></h1>
+  <p class="section-lead">Everything an Indian traveler needs to know before heading to Bali.</p>
+
+  <h2 class="sub">🛂 Visa for Indians</h2>
+  <div class="visa-steps">
+    <div class="visa-step">
+      <div class="visa-step-content">
+        <h4>Visa on Arrival (VoA) — Easiest Option</h4>
+        <p>Indians can get a <strong>30-day Visa on Arrival</strong> at Bali's Ngurah Rai Airport. Cost: <strong>IDR 500,000 (~₹2,700)</strong>. Extendable for another 30 days. Pay at dedicated VoA counter before immigration. Carry USD 50 cash as backup (some machines don't accept Indian cards).</p>
+      </div>
+    </div>
+    <div class="visa-step">
+      <div class="visa-step-content">
+        <h4>E-VOA (Online Pre-Approval) — Faster Process</h4>
+        <p>Apply at <a href="https://molina.imigrasi.go.id" target="_blank" style="color: var(--teal);">molina.imigrasi.go.id</a> before travel. Same cost (IDR 500,000), but you get approval in advance and skip the VoA queue at the airport. Recommended for peak season travel (Jul–Aug).</p>
+      </div>
+    </div>
+    <div class="visa-step">
+      <div class="visa-step-content">
+        <h4>Documents Required</h4>
+        <p>Valid Indian passport (6+ months validity), return ticket proof, accommodation proof, USD 2,000 equivalent funds proof (bank statement — rarely checked but good to carry). No need to visit Indonesian embassy in India.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tip-icon">💱</div>
+      <div class="tip-title">Currency & Payments</div>
+      <div class="tip-content">
+        Currency: <strong>Indonesian Rupiah (IDR)</strong>. ₹1 ≈ IDR 185.<br><br>
+        Carry <strong>USD 200–300 in cash</strong> — better exchange rates than converting INR directly. Best rates at <strong>"Authorized Money Changers"</strong> in Kuta/Seminyak (NOT airport). Avoid "PT Dirgahayu" — notorious for scams (count your money before leaving). ATMs widely available; HSBC, BCA, Mandiri have lower fees.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📱</div>
+      <div class="tip-title">SIM Card & Internet</div>
+      <div class="tip-content">
+        Buy at <strong>Telkomsel (Simpati)</strong> or <strong>XL Axiata</strong> at the airport arrivals.<br><br>
+        <strong>Telkomsel Tourist SIM:</strong> IDR 95,000 for 15 days, 15GB data (~₹515). Good coverage even in remote areas. Alternatively, get eSIM before travel — <strong>Airalo</strong> or <strong>Nomad</strong> apps sell Indonesia eSIMs from ~₹800 for 7 days/5GB.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🏥</div>
+      <div class="tip-title">Health & Safety</div>
+      <div class="tip-content">
+        <strong>Travel insurance is mandatory</strong> — medical costs can be high. Recommended: World Nomads or Bajaj Allianz.<br><br>
+        Drink only <strong>bottled/filtered water</strong> — never tap. Get Hepatitis A + Typhoid vaccines before travel (check with doctor). Sunscreen SPF 50+ essential. DEET mosquito repellent recommended (dengue present). Bali is generally very safe for tourists.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🙏</div>
+      <div class="tip-title">Cultural Etiquette</div>
+      <div class="tip-content">
+        <strong>Dress respectfully</strong> at temples — cover shoulders and knees (sarong provided at entry).<br><br>
+        Don't step over temple offerings (flowers/incense on ground). Always ask permission before photographing ceremonies or locals. <strong>Left hand is considered unclean</strong> — use right hand for giving/receiving. Remove shoes entering homes and some temples. Bargaining is normal at markets — smile and be respectful.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🎒</div>
+      <div class="tip-title">What to Pack</div>
+      <div class="tip-content">
+        <strong>Essentials:</strong> Light cotton/linen clothes, swimwear, sarong (temple visits), flip-flops + walking shoes, SPF 50 sunscreen.<br><br>
+        <strong>Useful:</strong> Insect repellent (DEET), portable charger, waterproof bag for beach, light rain jacket (rainy season), small day backpack, cash wallet/money belt, reusable water bottle with filter.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🌡️</div>
+      <div class="tip-title">Weather & Best Time</div>
+      <div class="tip-content">
+        <strong>Sep–Oct: Best overall</strong> — post-monsoon, lush greenery, good prices, manageable crowds.<br><br>
+        <strong>Jul–Aug:</strong> Dry, ideal weather, but peak crowds & highest prices. Book 2–3 months ahead.<br><br>
+        <strong>Apr–Jun:</strong> Shoulder season, good balance of weather and value.<br><br>
+        <strong>Nov–Mar:</strong> Rainy season. Afternoon/evening showers daily. Budget prices, lush scenery. Not ideal for beach holidays.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">🌅</div>
+      <div class="tip-title">Beat the Crowds</div>
+      <div class="tip-content">
+        <strong>Arrive early everywhere!</strong> Most temples and viewpoints are magical at 7–9 AM before tour buses arrive.<br><br>
+        <strong>Tegallalang Rice Terraces:</strong> Before 8 AM.<br>
+        <strong>Lempuyang Gates:</strong> Before 9 AM (queue starts at 7 AM).<br>
+        <strong>Tegenungan Waterfall:</strong> 7–9 AM.<br>
+        <strong>Nusa Penida:</strong> Weekdays only if possible.
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📞</div>
+      <div class="tip-title">Emergency Numbers</div>
+      <div class="tip-content">
+        <strong>Police:</strong> 110 <br>
+        <strong>Ambulance:</strong> 118 <br>
+        <strong>Tourist Police (Bali):</strong> +62 361 224 111 <br>
+        <strong>Indian Embassy Jakarta:</strong> +62 21 520 4152 <br>
+        <strong>BIMC Hospital Bali (English-speaking):</strong> +62 361 761 263 <br><br>
+        Save these in your phone before travel!
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ HIDDEN GEMS ═══ -->
+<section id="gems" class="section">
+  <h1 class="section-title">Hidden <span>Gems</span></h1>
+  <p class="section-lead">Offbeat spots, Instagram secrets, and the things most tourists completely miss.</p>
+
+  <div class="gems-list">
+    <div class="gem-card">
+      <div class="gem-emoji">🌊</div>
+      <div class="gem-name">Tukad Cepung Waterfall</div>
+      <div class="gem-desc">A magical waterfall hidden inside a cave — sunlight pierces through a rock opening creating a divine cathedral effect. Only accessible via a short river walk.</div>
+      <div class="gem-tip">📍 Near Bangli, 45 min from Ubud · Best: 10 AM–12 PM for the light</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🏖️</div>
+      <div class="gem-name">Nyang Nyang Beach</div>
+      <div class="gem-desc">1km of deserted white sand beach near Uluwatu. Requires a 20-min steep hike down 500+ steps — which keeps it completely empty. Pristine and wild.</div>
+      <div class="gem-tip">📍 Southern Bukit Peninsula · Almost no tourists</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🎋</div>
+      <div class="gem-name">Munduk Village</div>
+      <div class="gem-desc">Northern highlands, cool mountain air, clove and coffee plantations, spectacular waterfall. Far from crowds. A completely different, tranquil side of Bali.</div>
+      <div class="gem-tip">📍 3 hrs from Ubud · Best day trip for nature lovers</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🌸</div>
+      <div class="gem-name">Sidemen Road & Valley</div>
+      <div class="gem-desc">A valley with Mount Agung as backdrop. Traditional weaving villages, Aga communities, spectacular rice fields. What Ubud looked like 20 years ago.</div>
+      <div class="gem-tip">📍 Near Karangasem · Rarely visited by tourists</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🔥</div>
+      <div class="gem-name">Sekumpul Waterfall</div>
+      <div class="gem-desc">Bali's most beautiful waterfall — a cluster of 7 falls in a lush valley. 45-min trek through jungle and rice fields. Far north, but worth every km.</div>
+      <div class="gem-tip">📍 Singaraja, North Bali · 2.5 hrs from Ubud · Go on weekdays</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🏘️</div>
+      <div class="gem-name">Tenganan Village</div>
+      <div class="gem-desc">One of Bali's last Aga (original Balinese) villages. Unique double ikat weaving (geringsing cloth), ancient traditions. Completely different from Hindu Bali.</div>
+      <div class="gem-tip">📍 Near Candidasa · East Bali · Free entry, buy direct from weavers</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">📸</div>
+      <div class="gem-name">Campuhan Ridge Walk</div>
+      <div class="gem-desc">A 9km ridge walk through Ubud's hills at sunrise. Zero entry fee, stunning views, zero tourists at 6:30 AM. Best kept secret in Ubud.</div>
+      <div class="gem-tip">📍 Starts near Ibah Hotel, Ubud · Free · Sunrise walk = magical</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🎵</div>
+      <div class="gem-name">Penestanan Artists' Village</div>
+      <div class="gem-desc">A 15-minute walk from central Ubud through rice fields. Painters' colony, studios, galleries, cafes. Where the real Ubud creative scene lives.</div>
+      <div class="gem-tip">📍 10 min west of Ubud Palace · Walk through paddy fields</div>
+    </div>
+    <div class="gem-card">
+      <div class="gem-emoji">🌿</div>
+      <div class="gem-name">Jatiluwih UNESCO Rice Terraces</div>
+      <div class="gem-desc">More spectacular than Tegallalang but far fewer visitors. UNESCO-listed working rice paddies, cycling routes, authentic subak irrigation system still active.</div>
+      <div class="gem-tip">📍 Tabanan Regency · 1.5 hrs from Ubud · Far better than Tegallalang for serious photography</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2 class="sub">📸 Top Instagram-Worthy Spots (with Best Timing)</h2>
+  <table class="rest-table">
+    <thead>
+      <tr><th>Spot</th><th>Best Time</th><th>Pro Tip</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Gates of Heaven, Lempuyang</strong></td><td>7–9 AM</td><td>The "reflection" is actually a mirror placed by the photographer — fun but touristy. Queue early.</td></tr>
+      <tr><td><strong>Tegallalang Rice Terraces</strong></td><td>7–10 AM or 4–6 PM</td><td>Hire a scooter to reach less-photographed sections north of the main viewpoint.</td></tr>
+      <tr><td><strong>Uluwatu Temple Sunset</strong></td><td>5:30–6:30 PM</td><td>Position yourself on the western cliff path 30 min before sunset for clean shots.</td></tr>
+      <tr><td><strong>Tanah Lot at Low Tide</strong></td><td>30 min before sunset</td><td>At low tide you can walk across to the temple. Check tide tables before going.</td></tr>
+      <tr><td><strong>Nusa Penida Kelingking</strong></td><td>8–10 AM</td><td>Come before tour boats arrive. Descend the cliff for the real shot (not just viewpoint).</td></tr>
+      <tr><td><strong>Campuhan Ridge Walk</strong></td><td>6:00–7:30 AM</td><td>Morning mist on the hills. Zero tourists. Golden grass in dry season.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<script>
+  function showTab(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    event.target.classList.add('active');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  function toggleDay(header) {
+    const card = header.parentElement;
+    card.classList.toggle('open');
+  }
+</script>
+</body>
+</html>
